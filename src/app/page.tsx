@@ -176,7 +176,7 @@ export default function PortfolioLanding() {
                                                 Amit Masram
                                           </h1>
                                           {/* Location with minimal globe icon */}
-                                          <div className={`flex items-center text-xs ${isDarkMode ? "text-white-100" : "text-gray-500"} mb-1`}>
+                                          <div className={`flex items-center text-xs ${isDarkMode ? "text-[#8b8e95]" : "text-[#74777e]"} mb-1`}>
                                                 {/* Globe Icon and Color - #AD6242 */}
                                                 <Globe className="w-[14px] h-[14px] mr-[6px] opacity-70" style={{ color: '#E86F4A' }} strokeWidth={1.5} />
                                                 <span>Tech Valley, Mars</span>
@@ -273,7 +273,7 @@ export default function PortfolioLanding() {
                                                                         {/* Bottom Row: Spacer + Subtitle */}
                                                                         <div className="flex items-start gap-3 w-full -mt-2.5">
                                                                               <div className="w-[6px] flex-shrink-0"></div>
-                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-gray-300" : "text-gray-500"} flex-1`}>
+                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-[#8b8e95]" : "text-[#74777e]"} flex-1`}>
                                                                                     {item.description}
                                                                               </p>
                                                                         </div>
@@ -363,7 +363,7 @@ export default function PortfolioLanding() {
                                                                         </span>
                                                                         <div className="min-w-0 flex-1">
                                                                               <h3 className="text-[14px] md:text-[15px] font-semibold leading-tight group-hover:underline">{item.title}</h3>
-                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-gray-300" : "text-gray-500"} mt-1`}>{item.description}</p>
+                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-[#8b8e95]" : "text-[#74777e]"} mt-1`}>{item.description}</p>
                                                                         </div>
                                                                   </div>
                                                             ) : (
@@ -379,7 +379,7 @@ export default function PortfolioLanding() {
                                                                         </span>
                                                                         <div className="min-w-0 flex-1">
                                                                               <h3 className="text-[14px] md:text-[15px] font-semibold leading-tight group-hover:underline">{item.title}</h3>
-                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-gray-300" : "text-gray-500"} mt-1`}>{item.description}</p>
+                                                                              <p className={`text-[0.85rem] md:text-[0.95rem] ${isDarkMode ? "text-[#8b8e95]" : "text-[#74777e]"} mt-1`}>{item.description}</p>
                                                                         </div>
                                                                   </a>
                                                             )}
