@@ -6,7 +6,7 @@ import { Moon, Sun, ChevronDown, ChevronUp, ArrowUpRight, Globe } from "lucide-r
 import { useRouter } from 'next/navigation'
 import { useDarkMode } from "@/lib/useDarkMode"
 import Image from 'next/image'
-import AmitImage from '@/assets/amitmasram1.jpeg'
+import AmitImage from '@/assets/amitmasram0.webp'
 import { JetBrains_Mono } from 'next/font/google'
 
 const jetbrainsMono = JetBrains_Mono({
@@ -56,7 +56,7 @@ const workItems: WorkItem[] = [
 
 // Sample thought items
 const thoughtItems: ThoughtItem[] = [
-      { content: " \"We're here for a limited time, but the possibilities are endless.\" – Let's talk!" },
+      { content: " \" We're here for a limited time, but the possibilities are endless.\" " },
 
 ];
 
@@ -254,12 +254,12 @@ export default function PortfolioLanding() {
                                                                                                 height={24}
                                                                                                 className="object-cover rounded-md w-[24px] h-[24px]"
                                                                                           /> */}
-                                                                                            <span
-                                                                              className={`-mt-1 md:-mt-1.5 text-[1rem] md:text-[1.1rem] select-none ${isDarkMode ? 'text-gray-400' : 'text-black-400'}`}
-                                                                              style={{ lineHeight: '1', display: 'inline-block', transform: 'translateY(-3px)' }}
-                                                                        >
-                                                                              ▪
-                                                                        </span>
+                                                                                          <span
+                                                                                                className={`-mt-1 md:-mt-1.5 text-[1rem] md:text-[1.1rem] select-none ${isDarkMode ? 'text-gray-400' : 'text-black-400'}`}
+                                                                                                style={{ lineHeight: '1', display: 'inline-block', transform: 'translateY(-3px)' }}
+                                                                                          >
+                                                                                                ▪
+                                                                                          </span>
                                                                                     </div>
                                                                                     <h3 className="text-[14px] md:text-[15px] font-semibold leading-none group-hover:underline pr-2">
                                                                                           {item.name}
@@ -400,7 +400,7 @@ export default function PortfolioLanding() {
                               <div className="flex flex-col items-center gap-4 mb-8">
                                     <hr className="w-full border-t border-gray-300 mt-1 mb-2" />
                                     <p className="text-[14px] md:text-[15px] text-center">
-                                          My DMs are always open — <a href="https://x.com/messages/compose?recipient_id=1332622199786598403" target="_blank" rel="noopener noreferrer" className="text-blue-500 underline">reach out on X</a> anytime.
+                                          Always happy to meet new people —<a href="https://x.com/messages/compose?recipient_id=1332622199786598403" target="_blank" rel="noopener noreferrer" className="text-blue-500 underline"> reach me on X </a> anytime!
                                     </p>
                                     <p className="text-[14px] md:text-[15px] text-center">
                                           Email: <a href="mailto:amitxmasram@gmail.com" className="text-blue-500 underline">amitxmasram@gmail.com</a>
