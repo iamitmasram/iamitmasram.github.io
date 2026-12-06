@@ -187,7 +187,7 @@ export default function PortfolioLanding() {
                                                       href="https://x.com/iamitmasram"
                                                       target="_blank"
                                                       rel="noopener noreferrer"
-                                                      className="hover:underline text-blue-600"
+                                                      className={`hover:underline ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
                                                 >
                                                       X
                                                 </a>
@@ -196,7 +196,7 @@ export default function PortfolioLanding() {
                                                       href="https://www.linkedin.com/in/amitmasram/"
                                                       target="_blank"
                                                       rel="noopener noreferrer"
-                                                      className="hover:underline text-blue-600"
+                                                      className={`hover:underline ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
                                                 >
                                                       LinkedIn
                                                 </a>
@@ -205,7 +205,7 @@ export default function PortfolioLanding() {
                                                       href="https://github.com/iamitmasram"
                                                       target="_blank"
                                                       rel="noopener noreferrer"
-                                                      className="hover:underline text-blue-600"
+                                                      className={`hover:underline ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
                                                 >
                                                       GitHub
                                                 </a>
@@ -224,7 +224,7 @@ export default function PortfolioLanding() {
                                           Getting better as an engineer and thinker excites me. I enjoy building things and understanding the world, and currently focus on building AI applications.
                                     </p>
                                     <p className={`text-[0.90rem] md:text-[1.030rem] ${isDarkMode ? 'text-gray-200' : 'text-gray-800'}`}>
-                                          I like to read, try and experience new things. Beyond that, I’ve taken part in <span onClick={navigateToHackathons} className="text-blue-600 hover:underline cursor-pointer">hackathons</span> and contributed to <span onClick={navigateToOpenSource} className="text-blue-600 hover:underline cursor-pointer">open-source</span>.
+                                          I like to read, try and experience new things. Beyond that, I’ve taken part in <span onClick={navigateToHackathons} className={`hover:underline cursor-pointer ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}>hackathons</span> and contributed to <span onClick={navigateToOpenSource} className={`hover:underline cursor-pointer ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}>open-source</span>.
                                     </p>
                               </div>
 
@@ -321,7 +321,7 @@ export default function PortfolioLanding() {
                                                                                                       href={item.link}
                                                                                                       target="_blank"
                                                                                                       rel="noopener noreferrer"
-                                                                                                      className="inline-flex items-center gap-1 text-[13px] hover:underline font-medium text-blue-600"
+                                                                                                      className={`inline-flex items-center gap-1 text-[13px] hover:underline font-medium ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
                                                                                                 >
                                                                                                       <ArrowUpRight size={14} />
                                                                                                       Live
@@ -344,7 +344,7 @@ export default function PortfolioLanding() {
                               <div className="mb-4 -mt-2">
                                     <div className="flex items-center justify-between mb-2">
                                           <h2 className={`text-base md:text-lg font-bold mb-2 ${isDarkMode ? 'text-white' : 'text-black'}`}>Writings</h2>
-                                          <span className="text-blue-600 text-xs md:text-sm font-medium hover:underline cursor-pointer"><span onClick={navigateToWrintings}>View all</span> </span>
+                                          <span className={` text-xs md:text-sm font-medium hover:underline cursor-pointer ${isDarkMode ? 'text-[#8fa2ff]' : 'text-blue-700'}`}><span onClick={navigateToWrintings}>View all</span> </span>
                                     </div>
                                     <ul className="space-y-3 list-none pl-0 -mt-2">
                                           {writingItems.map((item, index) => (
@@ -400,10 +400,10 @@ export default function PortfolioLanding() {
                               <div className="flex flex-col items-center gap-4 mb-8">
                                     <hr className="w-full border-t border-gray-300 mt-1 mb-2" />
                                     <p className="text-[14px] md:text-[15px] text-center">
-                                          Always happy to meet new people —<a href="https://x.com/messages/compose?recipient_id=1332622199786598403" target="_blank" rel="noopener noreferrer" className="text-blue-500 underline"> reach me on X </a> anytime!
+                                          Always happy to meet new people —<a href="https://x.com/messages/compose?recipient_id=1332622199786598403" target="_blank" rel="noopener noreferrer" className={`underline ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}> reach me on X </a> anytime!
                                     </p>
                                     <p className="text-[14px] md:text-[15px] text-center">
-                                          Email: <a href="mailto:amitxmasram@gmail.com" className="text-blue-500 underline">amitxmasram@gmail.com</a>
+                                          Email: <a href="mailto:amitxmasram@gmail.com" className={`underline ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}>amitxmasram@gmail.com</a>
                                     </p>
                                     <hr className="w-full border-t border-gray-300 my-2" />
                               </div>
