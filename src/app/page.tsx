@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Moon, Sun, ChevronDown, ChevronUp, ArrowUpRight, Globe } from "lucide-react"
+import { Moon, Sun, ChevronDown, ChevronUp, ArrowUpRight, Globe, Github, Smartphone } from "lucide-react"
 import { useRouter } from 'next/navigation'
 import { useDarkMode } from "@/lib/useDarkMode"
 import Image from 'next/image'
@@ -25,8 +25,10 @@ interface ProjectItem {
       name: string;
       description: string;
       link: string;
+      sourceCode?: string;
       image: string;
       demo?: string;
+      androidApp?: string;
 }
 
 interface WritingItem {
@@ -62,30 +64,22 @@ const thoughtItems: ThoughtItem[] = [
 
 const projectItems: ProjectItem[] = [
 
-      // {
-      //       name: "Tourease",
-      //       description: "Plans personalized trip itineraries and adjusts recommendations in real time as you travel.",
-      //       link: "https://tourease.netlify.app/",
-      //       image: "https://avatars.githubusercontent.com/u/183259969?s=200&v=4"
-      // },
-      // {
-      //       name: "Inova8",
-      //       description: "Helps founders & businesses go from a rough idea to a working AI prototype, fast.",
-      //       link: "https://inova8.in/",
-      //       image: "https://scontent.cdninstagram.com/v/t51.82787-19/518133280_17850285762509742_2841479434577457000_n.jpg?_nc_cat=110&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=u0asY7NWM6QQ7kNvwHKPIUP&_nc_oc=Adp2OH3vk7VZ5BLIgT9_NwNumkOGHnhwe5ymX663CfBmhtttcx0K3Asqv98MCerNX_KJsQxGCGv5EkvEDaLkUQPj&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=NkmMniVmx5p8KJDRSwi5SA&_nc_ss=7b6a8&oh=00_Af-oh1lbZN1zoCKgngfZYf9FKIXHJP21gpOrBUI4nMxlHQ&oe=6A440C46"
-      // },
+
       {
             name: "Baba Construction",
             description: "Construction company specializing in residential and commercial projects.",
             link: "https://babaconstructions.co.in",
             image: "https://babaconstruction.netlify.app/logo.png",
-            demo: "https://youtu.be/dSys_oPTrs0?si=F_U8xiLk3VeXCoXe"
+            demo: "https://youtu.be/Iqr3XIhSnUQ?si=RI4jUHzFjVQYtHAK"
       },
       {
             name: "QuickWorker",
             description: "Quickly connects you with trusted local workers for all your needs.",
             link: "https://github.com/amitmasram/QuickWorker",
-            image: "https://i.pinimg.com/1200x/c4/35/6c/c4356cd5454d06585e0a46066b555172.jpg"
+            sourceCode: "https://github.com/amitmasram/QuickWorker",
+            demo: "https://youtu.be/Iqr3XIhSnUQ?si=RI4jUHzFjVQYtHAK",
+            image: "https://i.pinimg.com/1200x/c4/35/6c/c4356cd5454d06585e0a46066b555172.jpg",
+            androidApp: "https://play.google.com/store/apps/details?id=com.quickworker"
       },
       {
             name: "Hometro",
@@ -316,7 +310,7 @@ export default function PortfolioLanding() {
                                                                                           <p className={`text-[13px] md:text-[14px] ${isDarkMode ? "text-gray-300" : "text-gray-600"} leading-relaxed`}>
                                                                                                 {item.description}
                                                                                           </p>
-                                                                                          <div className="mt-4 flex items-center gap-4">
+                                                                                          <div className="mt-4 flex items-center gap-3.5">
                                                                                                 <a
                                                                                                       href={item.link}
                                                                                                       target="_blank"
@@ -324,9 +318,34 @@ export default function PortfolioLanding() {
                                                                                                       className={`inline-flex items-center gap-1 text-[13px] hover:underline font-medium ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
                                                                                                 >
                                                                                                       <ArrowUpRight size={14} />
-                                                                                                      Live
+                                                                                                      Live Site
                                                                                                 </a>
+
+                                                                                                {item.androidApp && (
+                                                                                                      <a
+                                                                                                            href={item.androidApp}
+                                                                                                            target="_blank"
+                                                                                                            rel="noopener noreferrer"
+                                                                                                            className={`inline-flex items-center gap-1 text-[13px] hover:underline font-medium ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
+                                                                                                      >
+                                                                                                            <Smartphone size={14} />
+                                                                                                            Android App
+                                                                                                      </a>
+                                                                                                )}
+
+                                                                                                {item.sourceCode && (
+                                                                                                      <a
+                                                                                                            href={item.sourceCode}
+                                                                                                            target="_blank"
+                                                                                                            rel="noopener noreferrer"
+                                                                                                            className={`inline-flex items-center gap-1 text-[13px] hover:underline font-medium ${isDarkMode ? "text-[#8fa2ff]" : "text-blue-700"}`}
+                                                                                                      >
+                                                                                                            <Github size={14} />
+                                                                                                            SourceCode
+                                                                                                      </a>
+                                                                                                )}
                                                                                           </div>
+
                                                                                     </div>
                                                                               </div>
                                                                         </div>
@@ -369,7 +388,7 @@ export default function PortfolioLanding() {
                                                             ) : (
                                                                   <a
                                                                         href={item.link}
-                                                                        className="flex items-start gap-3 group flex-1"
+                                                                        className="flex items-start gap-3 group flex-1 hover:no-underline"
                                                                   >
                                                                         <span
                                                                               className={`mt-2 md:mt-3 text-[1rem] md:text-[1.1rem] select-none ${isDarkMode ? 'text-gray-400' : 'text-black-400'}`}
@@ -392,7 +411,7 @@ export default function PortfolioLanding() {
                               <div className="mb-6 flex flex-col">
                                     <h2 className={`text-base md:text-lg font-bold mb-4 ${isDarkMode ? 'text-white' : 'text-black'}`}>Inner Code</h2>
                                     {thoughtItems.map((item, index) => (
-                                          <div key={index} className="mb-3 w-full md:w-[90%] lg:w-[80%] mx-auto">
+                                          <div key={index} className="mb-3 w-full md:w-[90%] lg:w-[80%] mx-auto -translate-x-2">
                                                 <p className="text-sm md:text-[0.95rem] lg:text-[0.92rem] italic font-thin text-center" style={{ fontFamily: 'Georgia, serif' }}>{item.content}</p>
                                           </div>
                                     ))}
